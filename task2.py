@@ -1,0 +1,15 @@
+content=input("Enter the content: ")
+file=open("output.txt","w")
+file.write(content)
+print("Data successfully written to 'output.txt'")
+file.close()
+
+append=input("Enter the content: ")
+file=open("output.txt","a")
+file.write("\n"+ append)
+print("Data successfully appended" )
+file.close()
+
+file=open("output.txt","r")
+print(file.read())
+file.close()
